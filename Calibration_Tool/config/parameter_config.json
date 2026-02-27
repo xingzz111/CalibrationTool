@@ -1,0 +1,78 @@
+{
+  "B08_B06_DAC_CAL": {
+    "index": {
+      "type": "int",
+      "label": "EEPROM索引",
+      "default": 22
+    },
+    "setVoltage": {
+      "type": "int",
+      "label": "设置电压 (mV)",
+      "default": 4100
+    }
+  },
+  "B08_PWM_CAL": {
+    "frequency": {
+      "type": "int",
+      "label": "频率 (Hz)",
+      "default": 128000
+    },
+    "duty": {
+      "type": "float",
+      "label": "占空比",
+      "default": 0.4
+    },
+    "index": {
+      "type": "int",
+      "label": "EEPROM索引",
+      "default": 23
+    }
+  },
+  "B06_PWM_CAL_VERIFY": {
+    "frequency": {
+      "type": "int",
+      "label": "频率 (Hz)",
+      "default": 128000
+    },
+    "duty": {
+      "type": "float",
+      "label": "占空比",
+      "default": 0.4
+    },
+    "index": {
+      "type": "int",
+      "label": "EEPROM索引",
+      "default": 23
+    }
+  },
+  "B08 Ship Mode CAL": {
+    "target_current": {
+      "type": "float",
+      "label": "目标电流 (mA)",
+      "default": 0.0045,
+      "decimals": 4
+    }
+  },
+  "COMMON_MANUAL_CAL": {
+    "index": {
+      "type": "int",
+      "label": "index (int)",
+      "default": 1
+    },
+    "currentValue": {
+      "type": "float",
+      "label": "当前测试值",
+      "default": 1.0
+    },
+    "targetGain": {
+      "type": "float",
+      "label": "目标gain值",
+      "default": 1.0
+    },
+    "targetOffset": {
+      "type": "float",
+      "label": "目标offset值",
+      "default": 0.0
+    }
+  }
+}
